@@ -6,8 +6,8 @@
 
 <br/><br/>
 
-<a href="mailto:mburhanudin149@gmail.com"><img src="https://img.shields.io/badge/Email-14161a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/m-burhanudin/"><img src="https://img.shields.io/badge/LinkedIn-14161a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="mailto:mburhanudin149@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/m-burhanudin/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" alt="LinkedIn"/></a>
 
 </div>
 
@@ -32,15 +32,7 @@ Full-Stack Developer focused on engineering resilient, end-to-end web applicatio
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,vue,tailwind,html,css&perline=10" alt="stack"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&perline=10" alt="stack"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,go,py&perline=10" alt="stack"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&perline=10" alt="stack"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,gcp,terraform&perline=10" alt="stack"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,vue,tailwind,html,css,flutter,dart,androidstudio,nodejs,express,php,laravel,go,py,postgres,mysql,mongodb,firebase,docker,linux,nginx,git,github,gcp,terraform,figma&perline=7" alt="Tech Stack"/>
 
 </div>
 
