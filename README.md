@@ -1,9 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=140&section=header&text=Muhammad%20Burhanudin&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Full-Stack%20Developer&descSize=18&descAlignY=60" alt="header" width="100%"/>
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&height=28&lines=Engineering+End-to-End+Web+%26+Mobile+Architectures;Crafting+Scalable+Backends+%26+High-Performance+Frontends;Payment+Workflows+%7C+Cloud+Infrastructure+%7C+REST+APIs" alt="Typing SVG" />
-<br/>
+<img src="assets/header.svg" alt="Muhammad Burhanudin - Full-Stack Developer" width="100%"/>
+<br/><br/>
 <a href="mailto:mburhanudin149@gmail.com"><img src="https://img.shields.io/badge/Email-14161a?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/m-burhanudin/"><img src="https://img.shields.io/badge/LinkedIn-14161a?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
 
